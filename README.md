@@ -1,5 +1,5 @@
 # amomeuex
-# ele nao me ama (pelo oque eu sei).
+**ele nao me ama pelo oque eu sei**
 # minha mãe ama ele.
 # ficamos por 4 meses.
 # ele me amava mais doque eu via.
